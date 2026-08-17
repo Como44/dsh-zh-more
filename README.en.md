@@ -29,6 +29,28 @@ Pick one in **Settings → Translation** (choice is remembered, applies instantl
 - Command names are translated **for display only**; execution still uses the English token (`/compact` works as usual).
 - Expanding a plugin card still shows the full English package name; English search still works.
 
+## Plugin list: category tabs + source badges
+
+At the top of **Settings → Plugins → Plugin list**, a **category tab bar** is added. Categories are organized the way a non-expert thinks — "what is it for" — and one click filters the cards:
+
+| Tab | What it contains |
+|---|---|
+| **All** | every plugin |
+| **System** | DSH core: sessions, storage, agents, jobs, networking, scheduling |
+| **Interface** | UI display & interaction (chat, settings, sidebar, theme, language) |
+| **Models** | LLM providers, default model, model selection |
+| **Tools** | what the agent can use: files, commands, web, skills, subagents, workflows |
+| **Security** | sandbox, approvals, permissions, credentials |
+| **Enhancements** | Chinese UI, cost tracking, remote access, TTS and other extras |
+
+Each card also gets a **source badge** on its top-right corner:
+
+- **Official** (blue): DeepSeek Harness components (`@deepseek-ai/*`)
+- **Self-made** (green): plugins you wrote yourself (defaults: this plugin and dsh-image-inline — edit the `SELF_MADE` set)
+- **Third-party** (orange): community plugins
+
+> Tabs and badges are independent of the translation mode: category filtering and source badges stay available even in "No translation" mode. Adjust `SELF_MADE` and `CATEGORY_OVERRIDE` at the top of `lib/client.js` to fit your own setup.
+
 ## Install
 
 ```sh
