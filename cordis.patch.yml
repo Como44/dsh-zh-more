@@ -1,0 +1,5 @@
+# dsh-zh-more 挂载行（持久通道：dsh plugin add 编入 bundles 后重启自动生效；
+# 服务运行时把本行写进 profile 的用户补丁层即可热挂载，无需重启）
+- insert:
+    - id: dsh-zh-more
+      name: 'dsh-zh-more'

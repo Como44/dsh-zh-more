@@ -1,0 +1,49 @@
+{
+  "name": "dsh-zh-more",
+  "version": "0.2.0",
+  "description": "DSH 中文增强补全：斜杠命令名与插件清单卡片中文化，支持三种显示模式（只显示中文 / 中英都显示 / 不翻译）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "chinese",
+    "zh",
+    "i18n",
+    "localization",
+    "translate",
+    "中文",
+    "汉化"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Como44/dsh-zh-more.git"
+  },
+  "homepage": "https://github.com/Como44/dsh-zh-more#readme",
+  "bugs": {
+    "url": "https://github.com/Como44/dsh-zh-more/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "license": "MIT"
+}
